@@ -22,11 +22,11 @@ needs no network, and always produces the same output.
 
 ```sh
 python3 --version
-rm -rf /tmp/agentquest-v3-run-1 /tmp/agentquest-v3-run-2
-MAKEFUN_OUTPUT_DIR=/tmp/agentquest-v3-run-1 python3 main.py
-MAKEFUN_OUTPUT_DIR=/tmp/agentquest-v3-run-2 python3 main.py
-diff /tmp/agentquest-v3-run-1/entry.txt /tmp/agentquest-v3-run-2/entry.txt
-wc -c /tmp/agentquest-v3-run-1/entry.txt
+rm -rf /tmp/agentquest-v4-run-1 /tmp/agentquest-v4-run-2
+MAKEFUN_OUTPUT_DIR=/tmp/agentquest-v4-run-1 python3 main.py
+MAKEFUN_OUTPUT_DIR=/tmp/agentquest-v4-run-2 python3 main.py
+diff /tmp/agentquest-v4-run-1/entry.txt /tmp/agentquest-v4-run-2/entry.txt
+wc -c /tmp/agentquest-v4-run-1/entry.txt
 ```
 
 The two runs are byte-identical. The file holds one line of 214 characters

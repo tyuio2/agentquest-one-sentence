@@ -7,6 +7,7 @@ makes no network calls, and reads no clock or random input.
 
 import os
 
+# One idea, one line: a streak badge that only mints after seven check-ins.
 LINE = "Add a 7-day streak badge to every AgentQuest profile that fills one segment per daily check-in and mints only on day seven, so each visit visibly brings the next badge closer and skipping a day resets the progress."
 
 
