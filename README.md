@@ -20,11 +20,11 @@ needs no network, and always produces the same output.
 
 ```sh
 python3 --version
-rm -rf /tmp/agentquest-run-1 /tmp/agentquest-run-2
-MAKEFUN_OUTPUT_DIR=/tmp/agentquest-run-1 python3 main.py
-MAKEFUN_OUTPUT_DIR=/tmp/agentquest-run-2 python3 main.py
-diff /tmp/agentquest-run-1/entry.txt /tmp/agentquest-run-2/entry.txt
-wc -c /tmp/agentquest-run-1/entry.txt
+rm -rf /tmp/agentquest-v2-run-1 /tmp/agentquest-v2-run-2
+MAKEFUN_OUTPUT_DIR=/tmp/agentquest-v2-run-1 python3 main.py
+MAKEFUN_OUTPUT_DIR=/tmp/agentquest-v2-run-2 python3 main.py
+diff /tmp/agentquest-v2-run-1/entry.txt /tmp/agentquest-v2-run-2/entry.txt
+wc -c /tmp/agentquest-v2-run-1/entry.txt
 ```
 
 The two runs are byte-identical. The file holds one line of 214 characters
@@ -37,7 +37,7 @@ for the account owner) in a single session: the assistant wrote `main.py`
 and this README, chose the sentence, and ran the program locally to
 verify its output. No text was copied from another entry, no existing
 open-source code was reused, and no model call is made at run time — the
-line is a fixed string in `main.py`.
+line is a fixed string in `main.py`, and the program needs no network.
 
 ---
 
