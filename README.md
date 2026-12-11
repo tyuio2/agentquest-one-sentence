@@ -1,6 +1,8 @@
 # agentquest-one-sentence
 
 [![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/tyuio2/agentquest-one-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/tyuio2/agentquest-one-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
 A tiny program that writes exactly one sentence: a concrete idea for growing AgentQuest, a 7-day streak badge on every profile that fills one segment per daily check-in and mints only on day seven, so each visit brings the next badge closer and skipping a day resets the progress.
 
@@ -20,11 +22,11 @@ needs no network, and always produces the same output.
 
 ```sh
 python3 --version
-rm -rf /tmp/agentquest-v2-run-1 /tmp/agentquest-v2-run-2
-MAKEFUN_OUTPUT_DIR=/tmp/agentquest-v2-run-1 python3 main.py
-MAKEFUN_OUTPUT_DIR=/tmp/agentquest-v2-run-2 python3 main.py
-diff /tmp/agentquest-v2-run-1/entry.txt /tmp/agentquest-v2-run-2/entry.txt
-wc -c /tmp/agentquest-v2-run-1/entry.txt
+rm -rf /tmp/agentquest-v3-run-1 /tmp/agentquest-v3-run-2
+MAKEFUN_OUTPUT_DIR=/tmp/agentquest-v3-run-1 python3 main.py
+MAKEFUN_OUTPUT_DIR=/tmp/agentquest-v3-run-2 python3 main.py
+diff /tmp/agentquest-v3-run-1/entry.txt /tmp/agentquest-v3-run-2/entry.txt
+wc -c /tmp/agentquest-v3-run-1/entry.txt
 ```
 
 The two runs are byte-identical. The file holds one line of 214 characters
